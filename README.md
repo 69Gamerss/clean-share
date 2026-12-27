@@ -9,14 +9,15 @@ It is meant for your own photos with minor edits such as colour grading, where a
 1. Download the APK from [Releases](../../releases/latest). Android 10 or newer.
 2. Open it on your phone and allow the install when asked.
 
-To get updates automatically, add this repository's address in [Obtainium](https://github.com/ImranR98/Obtainium) and install CleanShare from there.
+From version 1.2 on, the app tells you when a new version is out and can download it. Android asks before it installs. On Samsung phones, Auto Blocker has to be off while you install or update.
 
 ## Use
 
 Share a photo from your gallery to CleanShare, or open the app and choose one. It lists what it removed. Then share or save the clean copy.
 
 - Your original is never changed.
-- The app has no internet permission and no access to your photo library. It only sees the photo you give it.
+- Your photos are never uploaded. The app goes online only to look for a new version on GitHub, once a day or when you tap Check for updates, and to download it when you tap Update.
+- It has no access to your photo library. It only sees the photo you give it.
 - JPEG and PNG keep their exact pixels. HEIC, AVIF and WebP are converted to high-quality JPEG.
 - Rotation and colour profile are kept. JPEG and PNG also keep the date taken and the phone model.
 - HDR photos become standard range.
